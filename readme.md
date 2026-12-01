@@ -1,94 +1,111 @@
-<!-- ANIMATED HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=210&section=header&text=Tunahan%20%C3%96zgen%C3%A7&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%E2%80%A2%20Mobile%20%26%20Web%20Developer&descAlignY=63&descSize=16" alt="Header" />
-</div>
 
-<!-- TYPING EFFECT -->
-<div align="center">
-  <a href="https://tunahanozgenc.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+mobile+apps+with+Flutter+%26+Supabase;Creating+fast+web+projects+with+Astro+%26+Tailwind;Learning+clean+architecture+by+shipping+real+projects;Experimenting+with+Python+%26+Computer+Vision" alt="Typing SVG" />
-  </a>
-</div>
+# Tunahan Özgenç
+
+### Computer Engineering Student • Mobile & Web Developer
+
+<a href="https://tunahanozgenc.github.io">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+cross-platform+apps+with+Flutter+%26+Kotlin;Shipping+fast+web+products+with+Astro+%26+Supabase;Practicing+Clean+Architecture+%26+Riverpod;Exploring+Python+%26+Computer+Vision" alt="Tunahan Ozgenc" />
+</a>
 
 <br/>
 
-<!-- LINKS & LIVE WEBSITE -->
-<div align="center">
-  <a href="https://tunahanozgenc.github.io">
-    <img src="https://img.shields.io/badge/Live_Portfolio_Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/tunahan-%C3%B6zgen%C3%A7-0b582225b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Tunahanozgenc?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Tunahanozgenc&label=Views&color=0f172a&style=for-the-badge" alt="Profile Views" />
-</div>
+<a href="https://tunahanozgenc.github.io">
+  <img src="https://img.shields.io/badge/Live_Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/tunahan-%C3%B6zgen%C3%A7-0b582225b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://seninmarkan.vercel.app">
+  <img src="https://img.shields.io/badge/SeninMarkan-0F172A?style=for-the-badge&logo=astro&logoColor=38BDF8" alt="SeninMarkan" />
+</a>
+<a href="https://github.com/Tunahanozgenc?tab=repositories">
+  <img src="https://img.shields.io/badge/All_Repos-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+</a>
 
----
-
-### 👋 About Me
-
-Computer Engineering student focusing mainly on **mobile and web development**. Instead of listing every technology I've ever touched, I focus on shipping practical projects from scratch and getting better at architecture, UI/UX, and backend integration along the way.
-
-- 📱 **Main Focus:** Cross-platform mobile apps with **Flutter** (and native Android basics with **Kotlin**)
-- 🌐 **Web & Backend:** Modern web projects with **Astro & Tailwind**, backed by **Supabase**, **Firebase**, and **FastAPI**
-- 🧠 **Side Track:** Working on **Computer Vision & Deep Learning** with Python for academic and research projects
-- 🚀 **Portfolio:** Explore my interactive showcase at **[tunahanozgenc.github.io](https://tunahanozgenc.github.io)**
-
----
-
-### 🛠️ What I Actually Use
-
-<div align="center">
-
-**Mobile & Web**
 <br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,astro,tailwind&theme=dark" alt="Mobile and Web" />
 
-<br/><br/>
-
-**Backend, Databases & AI**
-<br/>
-<img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi,postgres,sqlite,python,pytorch&theme=dark" alt="Backend and AI" />
-
-<br/><br/>
-
-**Daily Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman&theme=dark" alt="Tools" />
+<img src="https://img.shields.io/github/followers/Tunahanozgenc?label=Followers&style=flat-square&logo=github&color=0284C7&labelColor=0F172A" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Tunahanozgenc?affiliations=OWNER&style=flat-square&logo=github&color=0EA5E9&labelColor=0F172A" alt="Stars" />
+<img src="https://img.shields.io/badge/Location-Turkey-0F172A?style=flat-square&labelColor=1E293B" alt="Location" />
+<img src="https://img.shields.io/badge/Focus-Mobile_%26_Web-0284C7?style=flat-square&labelColor=0F172A" alt="Focus" />
 
 </div>
 
 ---
 
-### 📌 Architecture & Workflow
+### 👋 About & Current Focus
 
-```text
-State Management  ──► Riverpod, Provider
-Architecture      ──► MVVM, Feature-first Clean Architecture
-Backend & Auth    ──► Supabase (PostgreSQL, RLS, Realtime), Firebase, REST APIs
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <br/>
+      I'm a <strong>Computer Engineering student</strong> building end-to-end <strong>mobile and web applications</strong>. Instead of listing every language I've seen in class, I focus on shipping real products and getting sharper at clean architecture, backend integration, and UI performance.
+      <br/><br/>
+      <ul>
+        <li>📱 <strong>Mobile:</strong> Flutter (Riverpod, Clean Architecture) &amp; Android (Kotlin)</li>
+        <li>🌐 <strong>Web:</strong> Fast storefronts &amp; web apps with Astro &amp; Tailwind CSS</li>
+        <li>⚡ <strong>Backend:</strong> Supabase (PostgreSQL, RLS, Realtime), Firebase &amp; FastAPI</li>
+        <li>🧠 <strong>AI / CV:</strong> Deep learning &amp; image classification experiments with PyTorch</li>
+      </ul>
+    </td>
+    <td width="48%" valign="top">
+
+```dart
+class Tunahan {
+  final String role = "Computer Eng. Student";
+  final List<String> mainStack = [
+    "Flutter", "Kotlin",
+    "Astro", "Supabase", "Firebase"
+  ];
+  final List<String> patterns = [
+    "Clean Architecture",
+    "MVVM",
+    "Riverpod"
+  ];
+  final String goal = "Build & ship real apps";
+}
 ```
 
-*Selected public repositories are pinned right below. Most of my active mobile/web apps currently live in private repos.*
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Activity
+### 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) |
+| **Web & UI** | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
+| **Backend & DB** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) |
+| **AI & Tools** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+
+---
+
+### 🚀 Featured Work
+
+| Project | What It Does | Stack | Access |
+| :--- | :--- | :--- | :---: |
+| **Legen** | Cross-platform real estate AI-CRM with Mapbox amenity analysis, WhatsApp Cloud API & 5-language support | `Flutter` `Supabase` `Mapbox` `n8n` | 🔒 Private |
+| **Bi'Bakım** | Barber & salon discovery and appointment booking app with role-based business panels & QR check-in | `Flutter` `Supabase` `Firebase` | 🚧 Building |
+| **SeninMarkan** | High-speed web storefront & multi-sector digital showcase platform | `Astro` `Tailwind` `Supabase` | [🌐 Live](https://seninmarkan.vercel.app) |
+| **SmartStay** | Smart tourism mobile app — **Teknofest 2024 Finalist** 🏆 | `Flutter` `Firebase` | 🏆 Finalist |
+| **Interactive Portfolio** | Personal developer showcase with interactive terminal & project gallery | `HTML` `CSS` `JavaScript` | [🌐 Live](https://tunahanozgenc.github.io) |
+
+---
+
+### 📈 Contribution Streak
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tunahanozgenc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tunahanozgenc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <a href="https://github.com/Tunahanozgenc">
+    <img src="https://streak-stats.demolab.com/?user=Tunahanozgenc&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tunahanozgenc&bg_color=0D1117&color=38BDF8&line=0284C7&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-<!-- ANIMATED FOOTER -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=100&section=footer" alt="Footer" />
+  <sub>Selected public repositories are pinned right below. Feel free to reach out on <a href="https://www.linkedin.com/in/tunahan-%C3%B6zgen%C3%A7-0b582225b/">LinkedIn</a> or explore <a href="https://tunahanozgenc.github.io">tunahanozgenc.github.io</a>.</sub>
 </div>
