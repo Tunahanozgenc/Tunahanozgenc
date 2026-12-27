@@ -9,9 +9,11 @@
 <p align="center">
   <a href="https://tunahanozgenc.github.io">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/tunahan-ozgenc/">LinkedIn</a>
+  <a href="https://biseans-web.pages.dev/">Bi'Seans</a>
   &nbsp;·&nbsp;
-  <a href="https://seninmarkan.vercel.app">SeninMarkan</a>
+  <a href="https://biseans-web.pages.dev/isletmeler-icin">Bi'Seans İşletmeler</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/tunahan-ozgenc/">LinkedIn</a>
 </p>
 
 Computer Engineering student focused on shipping end-to-end mobile and web products. I care about Clean Architecture, offline-resilient Flutter apps, PostgreSQL Row-Level Security, and fast web storefronts.
@@ -22,11 +24,11 @@ Computer Engineering student focused on shipping end-to-end mobile and web produ
 
 | Project | Overview | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **Bi'Seans** | Beauty, barber & salon discovery and booking platform with role-based business suite, QR check-in, and Supabase RLS backend | `Flutter` · `Riverpod` · `Supabase` · `Firebase` | Private · Launching Soon |
+| **Bi'Seans** | Beauty, barber & salon discovery and booking platform with role-based business suite, QR check-in, and Supabase RLS backend | `Flutter` · `Riverpod` · `Supabase` · `Cloudflare` | [Live Web ↗](https://biseans-web.pages.dev/) · [Business ↗](https://biseans-web.pages.dev/isletmeler-icin) |
 | **Legen** | Cross-platform real estate AI-CRM with Mapbox amenity intelligence, WhatsApp Cloud API, and 5-language support | `Flutter` · `Supabase` · `Mapbox` · `n8n` | Private |
 | **SeninMarkan** | High-speed web storefront and multi-sector digital showcase platform | `Astro` · `Tailwind` · `Supabase` | [Live ↗](https://seninmarkan.vercel.app) |
 | **SmartStay** | Smart tourism mobile app — **Teknofest 2024 Finalist** | `Flutter` · `Firebase` | Private · Finalist |
-| **Portfolio** | Minimal developer showcase with bento layout, TR/EN switcher, and interactive terminal | `HTML` · `Tailwind` · `JS` | [Live ↗](https://tunahanozgenc.github.io) |
+| **Portfolio** | Interactive **Three.js WebGL** showcase with TR/EN switcher, Bi'Seans spotlight, and developer console | `Three.js` · `CSS` · `JavaScript` | [Live ↗](https://tunahanozgenc.github.io) |
 
 ---
 
@@ -34,7 +36,7 @@ Computer Engineering student focused on shipping end-to-end mobile and web produ
 
 - **Mobile:** Flutter (`Riverpod`, `GoRouter`, Clean Architecture) · Native Android (`Kotlin`, `MVVM`, `Retrofit`)
 - **Backend & Data:** Supabase (`PostgreSQL`, `RLS`, `RPC`, `Edge Functions`) · Firebase · FastAPI · SQLite
-- **Web & AI:** Astro · Tailwind CSS · Vercel · Python (`PyTorch`, `OpenCV`)
+- **Web & AI:** Astro · Tailwind CSS · Cloudflare Pages · Vercel · Python (`PyTorch`, `OpenCV`)
 
 ---
 
